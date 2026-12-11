@@ -3,7 +3,8 @@
 // Craft note:
 // Every quantity is weighed, the milk and oil temperatures are named, and the
 // glaze reuses the dough's cardamom so the donut tastes designed, not
-// assembled.
+// assembled. The 2-hour freshness window is stated honestly instead of
+// pretending fried dough keeps.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
